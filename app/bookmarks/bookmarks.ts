@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "e3a430c7-2875-40ed-885d-03e6662d1407",
+    date: "2026-11-28",
+    title: "Emscripten",
+    url: "https://emscripten.org/index.html",
+  },
+  {
     id: "d463a864-ceba-4924-8ebc-93bee707a7ad",
     date: "2026-11-27",
     title: "Angel Investing",
