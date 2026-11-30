@@ -13,6 +13,18 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "c89c25af-1b6f-41ae-9585-967a80987d73",
+    date: "2026-11-30",
+    title: "OpenAI: Perplexity and Intelligence",
+    url: "https://openai.com/index/perplexity-and-intelligence",
+  },
+  {
+    id: "e76eae78-248d-43c2-9d3d-b08f5e06d40b",
+    date: "2026-11-30",
+    title: "OpenAI: People Must Remain in Control of the Future",
+    url: "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  },
+  {
     id: "d5931f57-5077-402c-888f-999d2579f624",
     date: "2026-11-30",
     title: "Anthropic: How the Claude Code Team Does Code Review",
