@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "f4aa8e0d-32bf-40d2-9da5-6939c9a926bd",
+    date: "2026-11-29",
+    title: "Amazon S3 Supports Reading Parts of Multipart Uploads in Progress",
+    url: "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads",
+  },
+  {
     id: "e3a430c7-2875-40ed-885d-03e6662d1407",
     date: "2026-11-28",
     title: "Emscripten",
