@@ -27,7 +27,7 @@ const PROJECTS: RowListItem[] = [
   },
   {
     ariaLabel: "Link to the Nathan's gitops repository on GitHub",
-    description: "Self-hosted AI models on Kubernetes with vLLM",
+    description: "Self-hosted Kubernetes with vLLM",
     external: true,
     icon: <GitHubIcon />,
     href: "https://github.com/nwthomas/gitops",
@@ -43,7 +43,7 @@ const PROJECTS: RowListItem[] = [
   },
   {
     ariaLabel: "Link to Nathan's Watcher in the Water repository on GitHub",
-    description: "Monitor for home IP changes from ISP DHCP",
+    description: "Detect IP changes from ISP DHCP",
     external: true,
     icon: <GitHubIcon />,
     href: "https://github.com/nwthomas/watcher-in-the-water",

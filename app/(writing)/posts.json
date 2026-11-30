@@ -9,19 +9,19 @@
     {
       "id": "imagination",
       "title": "Imagination",
-      "description": "Imagination is what makes us great. Don't lose it.",
+      "description": "Imagination is what makes us great",
       "date": "2026-02-19"
     },
     {
       "id": "local-models",
       "title": "Local Models",
-      "description": "Learn how to run your own AI models locally",
+      "description": "Self-host AI models locally",
       "date": "2026-01-16"
     },
     {
       "id": "simple-is-hard-enough",
       "title": "Simple is Hard Enough",
-      "description": "Complexity is the enemy of maintainability",
+      "description": "Complexity is the enemy",
       "date": "2026-01-08"
     },
     {
@@ -40,13 +40,13 @@
     {
       "id": "training-your-first-ai-model",
       "title": "Training Your First AI Model",
-      "description": "Get started with AI by quickly training your first image classifier AI model",
+      "description": "Quickly train your first classifier",
       "date": "2024-02-22"
     },
     {
       "id": "debounce-versus-throttle",
       "title": "Debounce Versus Throttle",
-      "description": "While they might seem the same, debounce and throttle actually have different use cases",
+      "description": "Learn the difference between two popular utilities",
       "date": "2023-02-14"
     },
     {
@@ -58,13 +58,13 @@
     {
       "id": "finding-motivation-in-chaos",
       "title": "Finding Motivation in Chaos",
-      "description": "Change is a constant in life. Just keep working on yourself",
+      "description": "Change is a constant in life",
       "date": "2020-11-20"
     },
     {
       "id": "understanding-closures",
       "title": "Understanding Closures",
-      "description": "Closures are powerful, and this article will make you and expert on them",
+      "description": "Learn how to leverage closures in your work",
       "date": "2020-01-05"
     },
     {
@@ -76,7 +76,7 @@
     {
       "id": "the-pursuit-of-personal-fulfillment",
       "title": "The Pursuit of Personal Fulfillment",
-      "description": "Your reality is flexible and will bend to your efforts",
+      "description": "Your reality is flexible",
       "date": "2019-03-22"
     }
   ]

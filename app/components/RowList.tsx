@@ -67,16 +67,23 @@ export function RowList({ items, style }: Props) {
   );
 }
 
+// Title line height + text gap + one description line height
+const FIRST_DESCRIPTION_LINE_BOTTOM = "2.875rem";
+
 const styles = stylex.create({
   description: {
     color: "var(--foreground-secondary)",
     fontSize: "0.875rem",
     lineHeight: "1.25rem",
   },
+  // Ends at the first description line so the icon stays beside it when the description wraps
   icon: {
+    alignItems: "flex-end",
     color: "var(--foreground-secondary)",
+    display: "flex",
     flexShrink: 0,
-    marginBottom: "0.125rem",
+    height: FIRST_DESCRIPTION_LINE_BOTTOM,
+    paddingBottom: "0.125rem",
   },
   list: {
     marginLeft: {
@@ -88,6 +95,7 @@ const styles = stylex.create({
       "@media (min-width: 640px)": "-0.75rem",
     },
   },
+  // Ends at the first description line so the date stays beside it when the description wraps
   meta: {
     gap: "0.125rem",
     alignItems: "flex-end",
@@ -96,12 +104,14 @@ const styles = stylex.create({
     flexDirection: "column",
     flexShrink: 0,
     fontSize: "0.875rem",
+    justifyContent: "flex-end",
     lineHeight: "1.25rem",
     whiteSpace: "nowrap",
+    height: FIRST_DESCRIPTION_LINE_BOTTOM,
   },
   row: {
     gap: "1.25rem",
-    alignItems: "flex-end",
+    alignItems: "flex-start",
     backgroundColor: {
       default: "transparent",
       ":hover": "var(--surface)",
