@@ -42,12 +42,12 @@ const PROJECTS: RowListItem[] = [
     title: "Oura Ring MCP Server",
   },
   {
-    ariaLabel: "Link to Nathan's Watcher in the Water repository on GitHub",
-    description: "Detect IP changes from ISP DHCP",
+    ariaLabel: "Link to Nathan's Cartridge repository on GitHub",
+    description: "Play Game Boy games on the go",
     external: true,
     icon: <GitHubIcon />,
-    href: "https://github.com/nwthomas/watcher-in-the-water",
-    title: "Watcher in the Water",
+    href: "https://github.com/nwthomas/cartridge",
+    title: "Cartridge",
   },
 ];
 
