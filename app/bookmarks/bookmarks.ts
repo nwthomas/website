@@ -13,6 +13,16 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "35663b9c-80bd-4e57-921c-e2973a42b5c4",
+    date: "2026-12-02",
+    title: "CISA: Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+    url: "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+    footnotes: [
+      "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    ],
+  },
+  {
     id: "c89c25af-1b6f-41ae-9585-967a80987d73",
     date: "2026-11-30",
     title: "OpenAI: Perplexity and Intelligence",
