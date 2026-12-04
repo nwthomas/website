@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "3e291d52-9024-4a8f-9f93-ed79e59951a7",
+    date: "2026-12-04",
+    title: "Anthropic: Measuring Model Capabilities for Pacing the Frontier",
+    url: "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  },
+  {
     id: "35663b9c-80bd-4e57-921c-e2973a42b5c4",
     date: "2026-12-02",
     title: "CISA: Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
