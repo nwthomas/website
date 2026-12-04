@@ -165,6 +165,7 @@ export const FAVICON_HOSTNAMES: ReadonlySet<string> = new Set([
   "sunilpai.dev",
   "survey.stackoverflow.co",
   "systemdesign.io",
+  "tailscale.com",
   "tanstack.com",
   "techcrunch.com",
   "thinkingmachines.ai",

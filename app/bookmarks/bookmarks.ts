@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "e1cb97d5-7a4f-4d6a-a0bc-a83a28c89156",
+    date: "2026-12-04",
+    title: "Tailscale: Post-Quantum Key Exchange in Tailscale v1.106",
+    url: "https://tailscale.com/blog/pqc-key-exchange",
+  },
+  {
     id: "3e291d52-9024-4a8f-9f93-ed79e59951a7",
     date: "2026-12-04",
     title: "Anthropic: Measuring Model Capabilities for Pacing the Frontier",
@@ -26,6 +32,7 @@ export const BOOKMARKS: Bookmarks = [
     footnotes: [
       "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "https://tailscale.com/blog/pqc-key-exchange",
     ],
   },
   {
