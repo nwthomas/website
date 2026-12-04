@@ -45,8 +45,9 @@ function BookmarkRow({ bookmark }: BookmarkRowProps) {
         <BookmarkIcon url={bookmark.url} />
         <span {...stylex.props(styles.title)}>{bookmark.title}</span>
       </a>
-      {bookmark.footnotes && bookmark.footnotes.length > 0
-        ? bookmark.footnotes.map((footnote, f_i) => (
+      {bookmark.footnotes && bookmark.footnotes.length > 0 ? (
+        <span {...stylex.props(styles.footnotes)}>
+          {bookmark.footnotes.map((footnote, f_i) => (
             <a
               aria-label={`Link to footnote ${f_i + 1} for ${bookmark.title}`}
               href={footnote}
@@ -55,8 +56,9 @@ function BookmarkRow({ bookmark }: BookmarkRowProps) {
             >
               {f_i + 1}
             </a>
-          ))
-        : null}
+          ))}
+        </span>
+      ) : null}
     </div>
   );
 }
@@ -91,13 +93,17 @@ const styles = stylex.create({
     fontFamily: "var(--font-geist-mono), monospace",
     fontSize: "0.75rem",
     textDecorationLine: "none",
+    verticalAlign: "top",
     marginLeft: "0.25rem",
+  },
+  footnotes: {
+    whiteSpace: "nowrap",
   },
   // Sized to one line of text so the icon stays beside the first line of a wrapped title
   icon: {
     alignItems: "center",
-    display: "flex",
-    flexShrink: 0,
+    display: "inline-flex",
+    verticalAlign: "top",
     height: "1.5em",
     marginLeft: "1.25rem",
   },
@@ -105,20 +111,24 @@ const styles = stylex.create({
   // The intrinsic size is a single-line row estimate until the browser remembers the real height.
   // content-visibility also clips painting to the row, so padding leaves room for the link focus
   // ring and negative margins cancel it out, keeping 0.25rem between rows.
+  // The row is one run of inline text so footnotes follow the title's last line. A hanging indent
+  // (date width + icon + gaps) keeps wrapped title lines aligned under the first one.
   item: {
+    "--bookmark-indent": "calc(10ch + 1.25rem + 1em + 0.5rem)",
     padding: "0.25rem",
     containIntrinsicSize: "auto 29px",
     marginBlock: "-0.125rem",
     marginInline: "-0.25rem",
     contentVisibility: "auto",
-    display: "flex",
-  },
-  link: {
-    display: "flex",
     fontFamily: "var(--font-geist-mono), monospace",
     fontSize: "0.875rem",
     lineHeight: 1.5,
     overflowWrap: "break-word",
+    textIndent: "calc(-1 * var(--bookmark-indent))",
+    paddingLeft: "calc(0.25rem + var(--bookmark-indent))",
+  },
+  link: {
+    fontFamily: "var(--font-geist-mono), monospace",
     textDecorationLine: "none",
   },
   // A column flex container so the rows' negative vertical margins add up instead of collapsing.
