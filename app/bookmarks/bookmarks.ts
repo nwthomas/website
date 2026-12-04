@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "55e8b627-470f-4eed-972a-3665a2a01e17",
+    date: "2026-12-04",
+    title: "Is My Website Post-Quantum?",
+    url: "https://ismywebsitepostquantum.vercel.app",
+  },
+  {
     id: "e1cb97d5-7a4f-4d6a-a0bc-a83a28c89156",
     date: "2026-12-04",
     title: "Tailscale: Post-Quantum Key Exchange in Tailscale v1.106",
@@ -33,6 +39,7 @@ export const BOOKMARKS: Bookmarks = [
       "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
       "https://tailscale.com/blog/pqc-key-exchange",
+      "https://ismywebsitepostquantum.vercel.app",
     ],
   },
   {
