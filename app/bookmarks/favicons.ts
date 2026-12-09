@@ -44,6 +44,7 @@ export const FAVICON_HOSTNAMES: ReadonlySet<string> = new Set([
   "cassandra.apache.org",
   "cheatsheetseries.owasp.org",
   "chunkviz.up.railway.app",
+  "claude.dev",
   "clerk.com",
   "cloud.google.com",
   "colah.github.io",

@@ -13,6 +13,18 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "7e3fe84f-8c41-499a-a500-b0d8d3818375",
+    date: "2026-12-09",
+    title: "Anthropic: Unhobbling Agent Harnesses",
+    url: "https://claude.dev/blog/unhobbling-agent-harnesses",
+  },
+  {
+    id: "b946a5b0-e251-4751-94e4-f3f9901f2bf8",
+    date: "2026-12-09",
+    title: "Paul Graham: Writes and Write-Nots",
+    url: "https://paulgraham.com/writes.html",
+  },
+  {
     id: "9d838e8d-62dc-420b-8da0-5b85f708f1d2",
     date: "2026-12-08",
     title: "Interoperable Context",
