@@ -69,6 +69,7 @@
     "typescript-eslint": "8.69.0"
   },
   "resolutions": {
+    "@jridgewell/sourcemap-codec": "1.6.0",
     "typescript-eslint": "8.69.0"
   },
   "engines": {

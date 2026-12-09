@@ -13,6 +13,13 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "9d838e8d-62dc-420b-8da0-5b85f708f1d2",
+    date: "2026-12-08",
+    title: "Interoperable Context",
+    url: "https://interoperable-context.org",
+    footnotes: ["https://interoperable.md"],
+  },
+  {
     id: "55e8b627-470f-4eed-972a-3665a2a01e17",
     date: "2026-12-04",
     title: "Is My Website Post-Quantum?",

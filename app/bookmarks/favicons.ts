@@ -90,6 +90,7 @@ export const FAVICON_HOSTNAMES: ReadonlySet<string> = new Set([
   "howhttps.works",
   "huggingface.co",
   "images.nvidia.com",
+  "interoperable-context.org",
   "ipleak.net",
   "isolveproblems.substack.com",
   "j.blaszyk.me",
