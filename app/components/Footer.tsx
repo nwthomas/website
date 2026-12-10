@@ -77,7 +77,6 @@ const styles = stylex.create({
   profileLink: {
     color: "var(--foreground)",
     fontSize: "0.875rem",
-    textDecorationLine: "none",
   },
   sourceItem: {
     color: "var(--foreground-muted)",
@@ -86,7 +85,6 @@ const styles = stylex.create({
   sourceLink: {
     color: "inherit",
     fontSize: "0.875rem",
-    textDecorationLine: "none",
     marginLeft: "auto",
   },
   text: {
