@@ -145,6 +145,7 @@ const styles = stylex.create({
   title: {
     textDecorationColor: "var(--foreground-muted)",
     textDecorationLine: "underline",
+    textDecorationStyle: "dotted",
     textUnderlineOffset: "3px",
     marginLeft: "0.5rem",
   },
