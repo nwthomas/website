@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "9f29e550-82a6-4e4a-8262-2f633bf47be3",
+    date: "2026-12-09",
+    title: "Use This Repo with Your Agent to Shut Down Your Startup",
+    url: "https://github.com/dmorrill/startup-shutdown",
+  },
+  {
     id: "7e3fe84f-8c41-499a-a500-b0d8d3818375",
     date: "2026-12-09",
     title: "Anthropic: Unhobbling Agent Harnesses",
