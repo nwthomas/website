@@ -169,7 +169,7 @@ a {
     sans-serif;
   opacity: 1;
   text-decoration-line: underline;
-  text-decoration-style: dotted;
+  text-decoration-style: solid;
   text-decoration-color: var(--foreground-muted);
   text-underline-offset: 3px;
   transition-duration: 200ms;
