@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "d28aa15b-8d2d-4fba-8458-5953dbbc63e9",
+    date: "2026-12-11",
+    title: "OpenAI: Introducing GPT-6.3 Astra",
+    url: "https://openai.com/index/introducing-gpt-6-3-astra",
+  },
+  {
     id: "9f29e550-82a6-4e4a-8262-2f633bf47be3",
     date: "2026-12-09",
     title: "Use This Repo with Your Agent to Shut Down Your Startup",
