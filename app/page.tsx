@@ -61,9 +61,9 @@ export default async function Page() {
         I'm a software engineer from San Francisco, CA. I've led work at Tesla, Loom, and X.
       </p>
       <p {...stylex.props(sharedStyles.textSecondary, styles.paragraph)}>
-        Here's my{" "}
-        <Link aria-label="Link to Nathan's writing" href="/writing">
-          writing
+        Here's my <Link href="/books">booklist</Link>,{" "}
+        <Link aria-label="Link to Nathan's bookmarks" href="/bookmarks">
+          bookmarks
         </Link>
         ,{" "}
         <a
@@ -74,12 +74,11 @@ export default async function Page() {
         >
           code
         </a>
-        ,{" "}
-        <Link aria-label="Link to Nathan's bookmarks" href="/bookmarks">
-          bookmarks
+        , and{" "}
+        <Link aria-label="Link to Nathan's writing" href="/writing">
+          writing
         </Link>
-        , and <Link href="/books">booklist</Link>. I also <a href="mailto:contact@nathanthomas.dev">angel invest</a> in
-        startups.
+        . I also <a href="mailto:contact@nathanthomas.dev">angel invest</a> in startups.
       </p>
       <GitHubContributions />
       <h2 {...stylex.props(styles.heading)}>Writing</h2>
