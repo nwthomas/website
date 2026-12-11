@@ -58,8 +58,7 @@ export default async function Page() {
   return (
     <section {...stylex.props(sharedStyles.pageSection)}>
       <p {...stylex.props(sharedStyles.textSecondary)}>
-        I'm a software engineer from San Francisco, CA with a multi-disciplinary background across engineering, design,
-        and product. I've led work at Tesla, Loom, and X.
+        I'm a software engineer from San Francisco, CA. I've led work at Tesla, Loom, and X.
       </p>
       <p {...stylex.props(sharedStyles.textSecondary, styles.paragraph)}>
         Here's my{" "}
