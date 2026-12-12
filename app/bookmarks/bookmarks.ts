@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "aff8307e-d43d-4041-b834-8cffba6538fa",
+    date: "2026-12-11",
+    title: "How Temporal Works",
+    url: "https://docs.temporal.io/encyclopedia/architecture/how-temporal-works",
+  },
+  {
     id: "d28aa15b-8d2d-4fba-8458-5953dbbc63e9",
     date: "2026-12-11",
     title: "OpenAI: Introducing GPT-6.3 Astra",

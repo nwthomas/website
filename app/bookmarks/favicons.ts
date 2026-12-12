@@ -66,6 +66,7 @@ export const FAVICON_HOSTNAMES: ReadonlySet<string> = new Set([
   "doc.rust-lang.org",
   "docs.aws.amazon.com",
   "docs.getdbt.com",
+  "docs.temporal.io",
   "ductus.sorenblank.com",
   "dunstanorchard.com",
   "emscripten.org",
