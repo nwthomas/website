@@ -61,6 +61,21 @@ html.dark {
   --surface-foreground: #d4d4d4;
 }
 
+/* Halloween contribution palette, enabled on October 31 by THEME_SCRIPT */
+html.halloween {
+  --contribution-1: #ffee4a;
+  --contribution-2: #ffc501;
+  --contribution-3: #fe9600;
+  --contribution-4: #03001c;
+}
+
+html.dark.halloween {
+  --contribution-1: #631c03;
+  --contribution-2: #bd561d;
+  --contribution-3: #fa7a18;
+  --contribution-4: #fddf68;
+}
+
 ::selection {
   background: var(--selection-background);
   color: var(--selection-foreground);

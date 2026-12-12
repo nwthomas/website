@@ -40,5 +40,11 @@ export const THEME_SCRIPT = `
     });
 
     setTheme(preferredTheme || SYSTEM_THEME);
+
+    // Uses the visitor's local date so Halloween starts and ends at their midnight
+    var today = new Date();
+    if (today.getMonth() === 9 && today.getDate() === 31) {
+      document.documentElement.classList.add("halloween");
+    }
   })();
 `;
