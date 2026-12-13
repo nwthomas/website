@@ -48,7 +48,7 @@ export async function GitHubContributions() {
   const height = DAYS_PER_WEEK * CELL_STEP - CELL_GAP;
 
   return (
-    <div {...stylex.props(styles.scroller)}>
+    <div {...stylex.props(styles.container)}>
       <a
         href={GITHUB_PROFILE_URL}
         target="_blank"
@@ -83,6 +83,9 @@ const styles = stylex.create({
   cell: {
     stroke: "var(--contribution-border)",
   },
+  container: {
+    marginTop: "2.5rem",
+  },
   graph: {
     display: "block",
     height: "auto",
@@ -90,28 +93,7 @@ const styles = stylex.create({
   },
   link: {
     display: "block",
-    flexShrink: 0,
-    minWidth: "42rem",
     width: "100%",
-  },
-  scroller: {
-    contain: "inline-size",
-    display: "flex",
-    scrollbarWidth: "none",
-    marginBottom: "-0.25rem",
-    marginLeft: "-1.25rem",
-    marginRight: "-1.25rem",
-    marginTop: "2.25rem",
-    overflowX: "auto",
-    overflowY: "hidden",
-    overscrollBehaviorX: "contain",
-    paddingBottom: "0.25rem",
-    paddingLeft: "1.25rem",
-    paddingRight: "1.25rem",
-    paddingTop: "0.25rem",
-    "::-webkit-scrollbar": {
-      display: "none",
-    },
   },
 });
 
