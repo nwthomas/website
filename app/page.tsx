@@ -47,7 +47,7 @@ const PROJECTS: RowListItem[] = [
     external: true,
     icon: <GitHubIcon />,
     href: "https://github.com/nwthomas/cartridge",
-    title: "Cartridge",
+    title: "Cartridge [WIP]",
   },
 ];
 
