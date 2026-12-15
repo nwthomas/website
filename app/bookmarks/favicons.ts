@@ -18,6 +18,7 @@ export const FAVICON_HOSTNAMES: ReadonlySet<string> = new Set([
   "arxiv.org",
   "astryx.atmeta.com",
   "aws.amazon.com",
+  "basecase.vc",
   "bbycroft.net",
   "bigdata.2minutestreaming.com",
   "bigscreenvr.com",

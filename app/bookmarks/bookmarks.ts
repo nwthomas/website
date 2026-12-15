@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "39a81b6a-8737-40bc-9d00-a2f1cd33f495",
+    date: "2026-12-14",
+    title: "Studying Swarms",
+    url: "https://basecase.vc/notes/studying-swarms",
+  },
+  {
     id: "aff8307e-d43d-4041-b834-8cffba6538fa",
     date: "2026-12-11",
     title: "How Temporal Works",
