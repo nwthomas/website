@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "0db053c3-f9cf-4945-a620-43f3c2fee05d",
+    date: "2026-12-14",
+    title: "What Makes Airbnb, Airbnb",
+    url: "https://news.airbnb.com/what-makes-airbnb-airbnb",
+  },
+  {
     id: "39a81b6a-8737-40bc-9d00-a2f1cd33f495",
     date: "2026-12-14",
     title: "Studying Swarms",

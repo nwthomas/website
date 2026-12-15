@@ -120,6 +120,7 @@ export const FAVICON_HOSTNAMES: ReadonlySet<string> = new Set([
   "nesbitt.io",
   "netflixtechblog.com",
   "newplayexchange.org",
+  "news.airbnb.com",
   "news.mit.edu",
   "newsletter.maartengrootendorst.com",
   "newsletter.pragmaticengineer.com",
