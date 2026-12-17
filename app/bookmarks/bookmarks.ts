@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "e9f3bab1-8ef2-4254-916d-aff0795f15e7",
+    date: "2026-12-16",
+    title: "Jane Street: Socratic Tutor",
+    url: "https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md",
+  },
+  {
     id: "0db053c3-f9cf-4945-a620-43f3c2fee05d",
     date: "2026-12-14",
     title: "What Makes Airbnb, Airbnb",
