@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "37250328-a5e2-4c71-86ed-32975d63c8db",
+    date: "2026-12-16",
+    title: "AWS: Timeouts, Retries, and Backoff with Jitter",
+    url: "https://builder.aws.com",
+  },
+  {
     id: "e9f3bab1-8ef2-4254-916d-aff0795f15e7",
     date: "2026-12-16",
     title: "Jane Street: Socratic Tutor",
