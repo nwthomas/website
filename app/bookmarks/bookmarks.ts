@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "fd63c686-c5c0-4d22-a57a-2b61c11535c3",
+    date: "2026-12-18",
+    title: "OpenAI: How We Built Intelligent UI in ChatGPT",
+    url: "https://openai.com/index/how-we-built-intelligent-ui",
+  },
+  {
     id: "37250328-a5e2-4c71-86ed-32975d63c8db",
     date: "2026-12-16",
     title: "AWS: Timeouts, Retries, and Backoff with Jitter",
