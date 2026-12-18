@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "51348dc7-0e2a-488a-a1aa-8e0ca3bb63ff",
+    date: "2026-12-18",
+    title: "Anthropic: Rattle Language",
+    url: "https://github.com/anthropics/rattle",
+  },
+  {
     id: "fd63c686-c5c0-4d22-a57a-2b61c11535c3",
     date: "2026-12-18",
     title: "OpenAI: How We Built Intelligent UI in ChatGPT",
