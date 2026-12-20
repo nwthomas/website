@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "1c53f59f-d11e-4473-b52a-f80fd52a7e2e",
+    date: "2026-12-19",
+    title: "MIT No-Claude License",
+    url: "https://github.com/the-shop/mitnc",
+  },
+  {
     id: "51348dc7-0e2a-488a-a1aa-8e0ca3bb63ff",
     date: "2026-12-18",
     title: "Anthropic: Rattle Language",
