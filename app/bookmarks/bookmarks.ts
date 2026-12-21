@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "1c75b0a8-fe37-4ffe-b025-0e1868aa2926",
+    date: "2026-12-21",
+    title: "Anthropic: Claude Opus 5.6 and Claude Sonnet 5.6",
+    url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  },
+  {
     id: "ece497c7-af7c-4140-8f0d-13c4d56d4f56",
     date: "2026-12-21",
     title: "Anthropic: Effective Context Engineering for AI Agents",
