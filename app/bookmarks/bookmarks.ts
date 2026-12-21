@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "ece497c7-af7c-4140-8f0d-13c4d56d4f56",
+    date: "2026-12-21",
+    title: "Anthropic: Effective Context Engineering for AI Agents",
+    url: "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+  },
+  {
     id: "1c53f59f-d11e-4473-b52a-f80fd52a7e2e",
     date: "2026-12-19",
     title: "MIT No-Claude License",
