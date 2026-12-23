@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "3982b704-bb02-4aa7-b5f0-c43c4c3e29f6",
+    date: "2026-12-22",
+    title: "Blood Programming Language",
+    url: "https://blood-lang.org",
+  },
+  {
     id: "1c75b0a8-fe37-4ffe-b025-0e1868aa2926",
     date: "2026-12-21",
     title: "Anthropic: Claude Opus 5.6 and Claude Sonnet 5.6",

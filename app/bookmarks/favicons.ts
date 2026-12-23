@@ -36,6 +36,7 @@ export const FAVICON_HOSTNAMES: ReadonlySet<string> = new Set([
   "blog.senko.net",
   "blog.southparkcommons.com",
   "blog.x.com",
+  "blood-lang.org",
   "brandonstanton.com",
   "buf.build",
   "build-a-cult.com",
