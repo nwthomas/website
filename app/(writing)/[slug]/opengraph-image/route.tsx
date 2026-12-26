@@ -32,7 +32,10 @@ export async function GET(request: NextRequest) {
     date = formatUTCTimestampToDateString(post.date);
   }
 
-  const postViews = await redis.get<number | null>(getPostViewsRedisKey(slug));
+  let postViews: number | null = null;
+  if (process.env.NODE_ENV === "production") {
+    postViews = await redis.get<number | null>(getPostViewsRedisKey(slug));
+  }
   const postViewsPostfix = postViews && postViews == 1 ? "view" : "views";
 
   return new ImageResponse(

@@ -4,7 +4,7 @@ import { BOOKMARKS } from "./bookmarks";
 import { BookmarksList } from "./BookmarksList";
 import Link from "next/link";
 import { Metadata } from "next";
-import { RssIcon } from "@/app/components/Icons/RssIcon";
+import { RssIcon } from "@/app/components/Icons";
 import { sharedStyles } from "@/app/styles";
 
 export const metadata: Metadata = {

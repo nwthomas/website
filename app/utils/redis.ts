@@ -24,13 +24,6 @@ class RedisSingleton {
   private isConnecting = false;
 
   public static getInstance(): RedisSingleton {
-    if (!REDIS_URL) {
-      throw new Error("REDIS_URL is not set");
-    }
-    if (!REDIS_TOKEN) {
-      throw new Error("REDIS_TOKEN is not set");
-    }
-
     if (!RedisSingleton.instance) {
       RedisSingleton.instance = new RedisSingleton();
     }
@@ -38,6 +31,12 @@ class RedisSingleton {
   }
 
   private async ensureConnection(): Promise<void> {
+    if (!REDIS_URL) {
+      throw new Error("REDIS_URL is not set");
+    }
+    if (!REDIS_TOKEN) {
+      throw new Error("REDIS_TOKEN is not set");
+    }
     if (this.client?.isOpen) {
       return;
     }
@@ -118,11 +117,7 @@ class RedisSingleton {
       return null;
     }
 
-    try {
-      return JSON.parse(value) as T;
-    } catch {
-      return value as T;
-    }
+    return this.parseValue<T>(value);
   }
 
   public async mGet<T = unknown>(keys: string[]): Promise<Record<string, T | null>> {
@@ -132,17 +127,22 @@ class RedisSingleton {
       throw new Error("Redis client not initialized");
     }
 
-    const values = (await this.client.mGet(keys)) as (T | null)[];
+    const values = await this.client.mGet(keys);
 
-    const result = values.reduce(
-      (acc, value, index) => {
-        acc[keys[index]] = value;
-        return acc;
-      },
-      {} as Record<string, T | null>,
-    );
+    const result: Record<string, T | null> = {};
+    for (const [index, value] of values.entries()) {
+      result[keys[index]] = value === null ? null : this.parseValue<T>(value);
+    }
 
     return result;
+  }
+
+  private parseValue<T>(value: string): T {
+    try {
+      return JSON.parse(value) as T;
+    } catch {
+      return value as T;
+    }
   }
 
   public async delete(key: string): Promise<boolean> {

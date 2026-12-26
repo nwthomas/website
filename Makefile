@@ -1,13 +1,10 @@
-.PHONY: install i dev lint postbuild start export favicons format test
+.PHONY: install i dev lint postbuild start favicons format test
 
 build:
 	bun run build
 
 dev:
 	bun run dev
-
-export:
-	next export
 
 favicons:
 	bun run favicons

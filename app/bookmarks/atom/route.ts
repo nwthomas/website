@@ -1,5 +1,5 @@
-import { BOOKMARKS } from "../bookmarks";
-import { formatUTCTimestampToDateString } from "@/app/utils/dates";
+import { BOOKMARKS } from "@/app/bookmarks/bookmarks";
+import { formatUTCTimestampToISOString } from "@/app/utils/dates";
 import { escapeXml } from "@/app/utils/xml";
 
 const MAX_ATOM_ITEMS = 100;
@@ -13,25 +13,18 @@ export function GET() {
     <link href="https://nathanthomas.dev/bookmarks/atom" rel="self"/>
     <link href="https://nathanthomas.dev/"/>
     <icon>https://nathanthomas.dev/icon.png</icon>
-    <updated>${formatUTCTimestampToDateString(BOOKMARKS[0].date)}</updated>
+    <updated>${formatUTCTimestampToISOString(BOOKMARKS[0].date)}</updated>
     <id>https://nathanthomas.dev/</id>
     <author>
         <name>Nathan Thomas | Bookmarks</name>
         <email>contact@nathanthomas.dev</email>
     </author>
     ${BOOKMARKS.slice(0, MAX_ATOM_ITEMS).reduce((acc, bookmark) => {
-      const dateMatch = bookmark.date.match(/\d{4}/);
-      if (!dateMatch) {
-        return "";
-      }
-
-      const bookmarkDate = formatUTCTimestampToDateString(bookmark.date);
-
       const entryContent = `<entry>
         <id>${escapeXml(bookmark.id)}</id>
         <title>${escapeXml(bookmark.title)}</title>
         <link href="${escapeXml(bookmark.url)}"/>
-        <updated>${bookmarkDate}</updated>
+        <updated>${formatUTCTimestampToISOString(bookmark.date)}</updated>
     </entry>`;
 
       return acc.length
