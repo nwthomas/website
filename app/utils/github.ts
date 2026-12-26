@@ -83,7 +83,7 @@ export async function getContributions(token: string, login = GITHUB_USERNAME): 
     throw new Error(`GitHub request failed (${data.errors.map((e) => e.message).join("; ")})`);
   }
 
-  const weeks = data.data?.user?.contributionsCollection.contributionCalendar.weeks ?? [];
+  const weeks = data.data?.user?.contributionsCollection?.contributionCalendar.weeks ?? [];
   return weeks.map((week) => ({
     days: week.contributionDays.map((day) => ({
       date: day.date,

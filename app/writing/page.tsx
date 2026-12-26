@@ -6,7 +6,7 @@ import Link from "next/link";
 import { Metadata } from "next";
 import { Post } from "@/app/(writing)/utils/types";
 import { RowList } from "@/app/components/RowList";
-import { RssIcon } from "@/app/components/Icons/RssIcon";
+import { RssIcon } from "@/app/components/Icons";
 import { postToRowListItem } from "@/app/(writing)/utils/postToRowListItem";
 import postsJson from "@/app/(writing)/posts.json";
 import { sharedStyles } from "@/app/styles";

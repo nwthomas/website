@@ -10,6 +10,9 @@ export async function GET() {
     weeks = await getHourlyContributions();
   } catch (error) {
     Sentry.captureException(error);
+    // Null body lets the WebMCP tool report GitHub activity as unavailable
+    // instead of surfacing a misleading zero-contribution summary.
+    return Response.json(null);
   }
 
   return Response.json({

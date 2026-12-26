@@ -1,11 +1,27 @@
-import { formatUTCTimestampToDateString } from "@/app/utils/dates";
+import { formatUTCTimestampToISOString } from "@/app/utils/dates";
 import { escapeXml } from "@/app/utils/xml";
+import { Post } from "@/app/(writing)/utils/types";
 import postsJson from "@/app/(writing)/posts.json";
 
 const MAX_ATOM_ITEMS = 100;
 
 export function GET() {
-  const { posts } = postsJson;
+  const posts = (postsJson.posts as Post[])
+    .filter((post) => !post.draft)
+    .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+  const updated = posts[0] ? formatUTCTimestampToISOString(posts[0].date) : new Date().toISOString();
+
+  const entries = posts
+    .slice(0, MAX_ATOM_ITEMS)
+    .map(
+      (post) => `<entry>
+        <id>${escapeXml(post.id)}</id>
+        <title>${escapeXml(post.title)}</title>
+        <link href="https://nathanthomas.dev/${escapeXml(post.id)}"/>
+        <updated>${formatUTCTimestampToISOString(post.date)}</updated>
+    </entry>`,
+    )
+    .join("\n    ");
 
   return new Response(
     `<?xml version="1.0" encoding="utf-8"?>
@@ -15,32 +31,13 @@ export function GET() {
     <link href="https://nathanthomas.dev/atom" rel="self"/>
     <link href="https://nathanthomas.dev/"/>
     <icon>https://nathanthomas.dev/icon.png</icon>
-    <updated>${formatUTCTimestampToDateString(posts[0].date)}</updated>
+    <updated>${updated}</updated>
     <id>https://nathanthomas.dev/</id>
     <author>
         <name>Nathan Thomas | Writing</name>
         <email>contact@nathanthomas.dev</email>
     </author>
-    ${posts.slice(0, MAX_ATOM_ITEMS).reduce((acc, post) => {
-      const dateMatch = post.date.match(/\d{4}/);
-      if (!dateMatch) {
-        return "";
-      }
-
-      const postDate = formatUTCTimestampToDateString(post.date);
-
-      const entryContent = `<entry>
-        <id>${escapeXml(post.id)}</id>
-        <title>${escapeXml(post.title)}</title>
-        <link href="https://nathanthomas.dev/${escapeXml(post.id)}"/>
-        <updated>${postDate}</updated>
-    </entry>`;
-
-      return acc.length
-        ? `${acc}
-    ${entryContent}`
-        : `${entryContent}`;
-    }, "")}
+    ${entries}
 </feed>`,
     {
       headers: {

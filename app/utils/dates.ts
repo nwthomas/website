@@ -15,3 +15,7 @@ export function formatUTCTimestampToShortDateString(timestamp: string): string {
     timeZone: "UTC",
   });
 }
+
+export function formatUTCTimestampToISOString(timestamp: string): string {
+  return new Date(timestamp).toISOString();
+}
