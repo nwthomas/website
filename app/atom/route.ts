@@ -1,9 +1,8 @@
 import { formatUTCTimestampToISOString } from "@/app/utils/dates";
 import { escapeXml } from "@/app/utils/xml";
+import { MAX_ATOM_ITEMS } from "@/app/utils/constants";
 import { Post } from "@/app/(writing)/utils/types";
 import postsJson from "@/app/(writing)/posts.json";
-
-const MAX_ATOM_ITEMS = 100;
 
 export function GET() {
   const posts = (postsJson.posts as Post[])

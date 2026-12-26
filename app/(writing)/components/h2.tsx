@@ -1,8 +1,8 @@
 import * as stylex from "@stylexjs/stylex";
 
-import { HeadingLevel } from "../utils/types";
+import { HeadingLevel } from "@/app/(writing)/utils/types";
 import type { ReactNode } from "react";
-import { getHeading } from "../utils/heading";
+import { getHeading } from "@/app/(writing)/utils/heading";
 import { sharedStyles } from "@/app/styles";
 
 export function H2({ children }: { children: ReactNode; id: string }) {

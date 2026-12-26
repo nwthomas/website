@@ -1,6 +1,6 @@
 import { Post, Slugs } from "./types";
 
-import postsJson from "../posts.json";
+import postsJson from "@/app/(writing)/posts.json";
 
 export function getSlugs(): Slugs {
   const posts = postsJson.posts as Post[];

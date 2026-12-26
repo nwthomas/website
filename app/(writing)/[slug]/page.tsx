@@ -4,7 +4,7 @@ import * as stylex from "@stylexjs/stylex";
 import { ImageOverlayContainer } from "@/app/components/ImageOverlay";
 import { Metadata } from "next";
 import { RedisIncrement } from "@/app/components/RedisIncrement";
-import { getSlugs } from "../utils/getSlugs";
+import { getSlugs } from "@/app/(writing)/utils/getSlugs";
 import { notFound } from "next/navigation";
 
 type Props = { params: Promise<{ slug: string }> };
