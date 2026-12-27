@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "e2b07b3d-b4f7-4f0c-9216-a3ce897a70a5",
+    date: "2026-12-27",
+    title: "Thinking Machines: Taming Reward Seeking in Inkling 2 Small and Mini",
+    url: "https://thinkingmachines.ai/blog/taming-reward-seeking",
+  },
+  {
     id: "3982b704-bb02-4aa7-b5f0-c43c4c3e29f6",
     date: "2026-12-22",
     title: "Blood Programming Language",
