@@ -15,7 +15,7 @@ export const BOOKMARKS: Bookmarks = [
   {
     id: "e2b07b3d-b4f7-4f0c-9216-a3ce897a70a5",
     date: "2026-12-27",
-    title: "Taming Reward Seeking in Inkling 2 Small and Mini",
+    title: "Thinking Machines: Taming Reward Seeking in Inkling 2 Small and Mini",
     url: "https://thinkingmachines.ai/blog/taming-reward-seeking",
   },
   {
