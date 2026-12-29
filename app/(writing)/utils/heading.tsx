@@ -12,7 +12,7 @@ function getHeadingAndHeadingId(heading: string) {
     return { heading, headingId: "" };
   }
 
-  const headingId = match ? match[1] : "";
+  const headingId = match[1];
   const headingWithoutId = heading.replace(/\[#([^\]]+)\]/g, "").trim();
 
   return { heading: headingWithoutId, headingId };

@@ -22,7 +22,7 @@ export async function GET(request: NextRequest) {
   const { posts } = postsJson;
   const pathname = new URL(request.nextUrl).pathname;
   const slug = pathname.split("/").filter(Boolean)[0];
-  const post = posts.find((post) => post.id === slug);
+  const post = posts.find((candidate) => candidate.id === slug);
 
   const title = post?.title || "An Essay by Nathan Thomas";
   const description = post?.description || "Read Nathan's writings on technical and soft skills";
@@ -36,7 +36,7 @@ export async function GET(request: NextRequest) {
   if (process.env.NODE_ENV === "production") {
     postViews = await redis.get<number | null>(getPostViewsRedisKey(slug));
   }
-  const postViewsPostfix = postViews && postViews == 1 ? "view" : "views";
+  const postViewsPostfix = postViews === 1 ? "view" : "views";
 
   return new ImageResponse(
     <div tw="flex items-center justify-center w-full h-full bg-white" style={{ fontFamily: "Geist Mono" }}>

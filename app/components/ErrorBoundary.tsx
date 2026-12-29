@@ -29,7 +29,6 @@ export class ErrorBoundary extends Component<Props, State> {
 
       Sentry.captureException(error);
     });
-    this.setState({ hasError: true });
   }
 
   render() {

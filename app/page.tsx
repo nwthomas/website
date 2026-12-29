@@ -15,6 +15,8 @@ import { withNewTabHint } from "@/app/utils/a11y";
 // one during the build renders without that section until the first regeneration after this interval.
 export const revalidate = 3600;
 
+const RECENT_POST_COUNT = 3;
+
 const PROJECTS: RowListItem[] = [
   {
     ariaLabel: "Link to Nathan's AI Training Roadmap",
@@ -52,7 +54,7 @@ const PROJECTS: RowListItem[] = [
 
 export default async function Page() {
   const { posts } = postsJson;
-  const lastThreePosts: Post[] = posts.slice(0, 3);
+  const recentPosts: Post[] = posts.slice(0, RECENT_POST_COUNT);
 
   return (
     <section {...stylex.props(sharedStyles.pageSection)}>
@@ -81,7 +83,7 @@ export default async function Page() {
       </p>
       <GitHubContributions />
       <h2 {...stylex.props(styles.heading)}>Writing</h2>
-      <RowList items={lastThreePosts.map(postToRowListItem)} style={styles.rowList} />
+      <RowList items={recentPosts.map(postToRowListItem)} style={styles.rowList} />
       <h2 {...stylex.props(styles.heading)}>Projects</h2>
       <RowList items={PROJECTS} style={styles.rowList} />
       <SpotifyTopTracks />

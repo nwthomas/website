@@ -3,12 +3,13 @@ import * as stylex from "@stylexjs/stylex";
 import { sharedStyles } from "@/app/styles";
 
 export function Blockquote({ children }: { children: ReactNode }) {
-  const normalizedChildren = Children.toArray(children).reduce<ReactNode[]>((acc, child, childIndex) => {
+  const childrenArray = Children.toArray(children);
+  const normalizedChildren = childrenArray.reduce<ReactNode[]>((acc, child, childIndex) => {
     if (typeof child !== "string") {
       acc.push(child);
       return acc;
     }
-    if (childIndex <= 0 || childIndex >= Children.toArray(children).length - 1) {
+    if (childIndex <= 0 || childIndex >= childrenArray.length - 1) {
       return acc;
     }
 
