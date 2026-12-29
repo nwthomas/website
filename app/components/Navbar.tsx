@@ -2,11 +2,11 @@
 
 import * as stylex from "@stylexjs/stylex";
 
-import { HeadingLevel } from "../(writing)/utils/types";
+import { HeadingLevel } from "@/app/(writing)/utils/types";
 import Link from "next/link";
 import { ReactNode } from "react";
 import { ThemeSwitch } from "./ThemeSwitch";
-import { formatUTCTimestampToDateString } from "../utils/dates";
+import { formatUTCTimestampToDateString } from "@/app/utils/dates";
 import { getHeading } from "@/app/(writing)/utils/heading";
 import postsJson from "@/app/(writing)/posts.json";
 import { sharedStyles } from "@/app/styles";

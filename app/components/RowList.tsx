@@ -43,7 +43,7 @@ export function RowList({ items, style }: Props) {
         );
 
         return (
-          <li data-unstyled="true" key={item.href}>
+          <li data-unstyled="true" key={`${item.href}-${item.title}`}>
             {item.external ? (
               <a
                 aria-label={item.ariaLabel ? withNewTabHint(item.ariaLabel) : undefined}

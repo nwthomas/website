@@ -97,7 +97,7 @@ export function Image({
           />
         </div>
       </button>
-      <p {...stylex.props(styles.caption)}>{title}</p>
+      {title ? <p {...stylex.props(styles.caption)}>{title}</p> : null}
     </div>
   );
 }

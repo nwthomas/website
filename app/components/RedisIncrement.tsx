@@ -7,6 +7,8 @@ export function RedisIncrement({ slug }: { slug: string }) {
   useEffect(() => {
     fetch(`/views?slug=${slug}`, {
       method: "POST",
+    }).catch(() => {
+      // View counts are best-effort; ignore failures so the page is unaffected.
     });
   }, [slug]);
 

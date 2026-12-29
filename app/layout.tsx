@@ -5,7 +5,7 @@ import * as stylex from "@stylexjs/stylex";
 import { Analytics } from "@/app/components/Analytics";
 import { BottomBlur } from "@/app/components/BottomBlur";
 import { ErrorBoundary } from "@/app/components/ErrorBoundary";
-import { Footer } from "./components/Footer";
+import { Footer } from "@/app/components/Footer";
 import { GeistMono } from "geist/font/mono";
 import { GeistSans } from "geist/font/sans";
 import type { Metadata } from "next";
