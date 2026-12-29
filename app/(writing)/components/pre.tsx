@@ -2,24 +2,26 @@ import * as stylex from "@stylexjs/stylex";
 import type { ReactNode } from "react";
 import { sharedStyles } from "@/app/styles";
 
-export const Pre = ({
+export function Pre({
   children,
   scroll = true,
   caption = null,
 }: {
   children: ReactNode;
-  scroll: boolean;
-  caption: ReactNode | null;
-}) => (
-  <div {...stylex.props(styles.wrapper)}>
-    <div {...stylex.props(styles.content, sharedStyles.pageSection)}>
-      <pre {...stylex.props(styles.pre, scroll ? styles.scroll : styles.noScroll)}>
-        <code>{children}</code>
-      </pre>
-      <p {...stylex.props(styles.caption)}>{caption}</p>
+  scroll?: boolean;
+  caption?: ReactNode | null;
+}) {
+  return (
+    <div {...stylex.props(styles.wrapper)}>
+      <div {...stylex.props(styles.content, sharedStyles.pageSection)}>
+        <pre {...stylex.props(styles.pre, scroll ? styles.scroll : styles.noScroll)}>
+          <code>{children}</code>
+        </pre>
+        {caption ? <p {...stylex.props(styles.caption)}>{caption}</p> : null}
+      </div>
     </div>
-  </div>
-);
+  );
+}
 
 const styles = stylex.create({
   caption: {
