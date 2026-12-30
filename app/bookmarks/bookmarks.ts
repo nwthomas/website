@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "ef3b8c0e-fd20-4fcf-84fe-07b64ebc83f6",
+    date: "2026-12-30",
+    title: "USG Follow-Up Joint Statement on Post-Quantum Cryptography",
+    url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography",
+  },
+  {
     id: "e2b07b3d-b4f7-4f0c-9216-a3ce897a70a5",
     date: "2026-12-27",
     title: "Thinking Machines: Taming Reward Seeking in Inkling 2 Small and Mini",

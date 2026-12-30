@@ -203,6 +203,7 @@ export const FAVICON_HOSTNAMES: ReadonlySet<string> = new Set([
   "www.desmos.com",
   "www.docker.com",
   "www.express-gateway.io",
+  "www.fast.ai",
   "www.figma.com",
   "www.highagency.com",
   "www.jasonscheirer.com",
