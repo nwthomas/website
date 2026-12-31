@@ -13,6 +13,12 @@ export type Bookmarks = Array<Bookmark>;
 
 export const BOOKMARKS: Bookmarks = [
   {
+    id: "b4bfd974-0302-44c3-8c6d-c405fe9b2611",
+    date: "2026-12-31",
+    title: "SpaceXSI: Introducing Grok 5",
+    url: "https://spacexsi.com/news/grok-5",
+  },
+  {
     id: "ef3b8c0e-fd20-4fcf-84fe-07b64ebc83f6",
     date: "2026-12-30",
     title: "USG Follow-Up Joint Statement on Post-Quantum Cryptography",
