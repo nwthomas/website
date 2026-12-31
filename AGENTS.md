@@ -20,6 +20,10 @@
 - Add or update tests when changing behavior
 - Validate changes with tests, linting, static analysis tools, formatters, and other repository guardrails before finishing
 
+## Git Workflow
+
+- Before committing and pushing, always confirm you are on the most recent version of the base branch you are working against: fetch it and bring in its latest commits before proceeding
+
 ## Commit Messages
 
 Use conventional commits for prefixes.
